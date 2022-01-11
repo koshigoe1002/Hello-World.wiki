@@ -1,11 +1,11 @@
 Welcome to the Hello-World wiki!
 
 # This is an 1
-''''ruby
+````ruby
 def hellow_world
 　puts 'hellow_world!'
 end
-''''
+````
 
 ## This is an 2
 

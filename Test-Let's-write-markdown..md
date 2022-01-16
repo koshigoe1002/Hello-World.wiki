@@ -17,4 +17,3 @@ end
 - [ ] 抽選機能を実装する🐰 
 
 _sidebar
-aaa
